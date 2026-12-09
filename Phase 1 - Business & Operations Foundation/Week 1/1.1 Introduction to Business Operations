@@ -1,0 +1,89 @@
+Phase 1 – Business & Operations Foundation
+Topic 1.1 – Introduction to Business Operations
+
+1. What I understood about Business Operations?
+Business operations are the day-to-day activities performed by a business that help it achieve its goals, earn profits and create value for its customers.
+Every company has business operations, irrespective of whether it is a product-based or a service-based company. However, the activities performed may differ depending on the nature of the business.
+
+Examples:
+•	Amazon: Managing inventory, processing customer orders, picking and packing products, delivering orders and handling returns.
+•	Zomato: Managing restaurant partnerships, processing food orders, assigning delivery partners and handling customer complaints.
+•	Toyota: Procuring raw materials, manufacturing vehicles, performing quality checks and distributing finished vehicles.
+•	Oracle Health: Understanding client requirements, implementing configurations, testing, resolving issues and delivering healthcare technology solutions.
+From these examples, I understood that operations are not limited to manufacturing or logistics. Every business needs operations to deliver its products or services to customers.
+
+2. Business Operations vs Operations Management
+Initially, these two terms appeared quite similar to me. However, I understood that business operations are the activities performed by a business, whereas operations management is concerned with planning, managing and improving those activities.
+Amazon: Picking, packing and delivering orders are the business operations whereas managing inventory and reducing delivery delays are the operations management.
+Zomato: Accepting and delivering food orders are the business operations whereas optimising delivery partner allocation and delivery time are the operations management.
+Toyota: Manufacturing vehicles are the business operations whereas reducing production waste and maintaining product quality are the operations management.
+Hospital: Patient registration and treatment are the business operations whereas managing patient waiting time, staff availability and hospital resources are the operations management.
+For example, delivering an order is a business operation. Ensuring that the order is delivered on time, at an appropriate cost and without any damage is a part of operations management.
+3. Business Operations in Product-Based and Service-Based Companies
+Another important thing I understood is that operations exist in both product-based and service-based companies.
+
+Product-based company – Toyota
+Some of its operational activities include:
+•	Procurement of raw materials.
+•	Production planning.
+•	Manufacturing and assembly.
+•	Quality inspection.
+•	Inventory management.
+•	Distribution of finished products.
+
+Service-based company – TCS
+Some of its operational activities include:
+•	Understanding client requirements.
+•	Allocating resources to projects.
+•	Delivering services.
+•	Monitoring project timelines.
+•	Maintaining service quality.
+•	Providing customer support.
+Although the nature of their operations is different, both companies need to manage their resources, costs, time and quality to meet customer expectations.
+
+4. Understanding How Operational Activities Are Connected
+Different operational activities within a business are interconnected. A delay or error in one activity can affect the subsequent activities and eventually impact the customer.
+Example – E-commerce order fulfilment
+Customer places an order → Payment confirmation → Inventory check → Product picking → Packaging → Shipping → Delivery
+If the product is unavailable in the warehouse despite being shown as available on the website, it can lead to:
+•	Delay in order processing.
+•	Delay in packaging and shipping.
+•	Late delivery or order cancellation.
+•	Customer dissatisfaction.
+•	Additional operational costs.
+This helped me understand why coordination between different departments is important for smooth business operations.
+
+5. Practical Exercise – Identifying an Operational Problem
+While solving an order-processing case study, I observed that Order B took three hours at the picking stage.
+If I were responsible for investigating this issue, I would first focus on the picking stage and try to understand why it took so much time.
+Some possible reasons that I identified were:
+1.	Insufficient stock availability.
+2.	Incorrect inventory records.
+3.	Staff not checking the order on time.
+However, these are only possible reasons. I would need to investigate further before identifying the actual cause of the delay.
+For example, if the inventory system showed that a product was available but the warehouse staff could not physically locate it, I would investigate whether there was a difference between the recorded and actual inventory.
+This exercise helped me understand that identifying where a problem occurs and identifying why it occurs are two different things.
+
+6. Relating the Concept to My Previous Experience
+While learning about business operations, I tried to relate the concept to some of the activities I performed at Oracle Cerner.
+Collecting requirements: Understanding what clients actually needed before implementing configuration changes.
+Validating existing data: Checking the accuracy and relevance of existing data before making changes.
+Communicating with consultants: Understanding project requirements and clarifying expectations to ensure correct implementation.
+Configuration implementation: Implementing the required changes according to client requirements.
+Testing and validation: Ensuring that the implemented changes were accurate and met the requirements.
+Project delivery: Completing the assigned configuration changes within the expected timelines while maintaining quality.
+For example, if a requirement was not properly understood during the initial stage of a project, it could result in incorrect configuration, additional testing, rework and eventually a delay in project delivery.
+This is similar to how an error at one stage of an operational process can affect the subsequent stages.
+I realised that although I was working as a Configuration Analyst, several of my responsibilities involved understanding requirements, coordinating activities, managing timelines and maintaining quality, which are also relevant to Operations.
+
+7. My Key Learnings
+•	Every business has operations, irrespective of its industry.
+•	Operations are not limited to manufacturing and supply chain.
+•	Business operations and operations management are different but interconnected.
+•	Different companies have different operational activities depending on their business models.
+•	A delay or error at one stage can affect the overall business process.
+•	Coordination between different departments is important for smooth operations.
+•	Identifying a problem and identifying its actual cause are two different things.
+•	It is important to validate possible reasons before drawing conclusions.
+•	Several skills from my previous professional experience are transferable to Operations roles.
+
